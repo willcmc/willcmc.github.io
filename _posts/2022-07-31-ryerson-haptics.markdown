@@ -2,6 +2,7 @@
 layout: post
 title:  "Current-Controlled DC Motor Drive for Haptic Feedback"
 date:   2022-07-31 00:00:00 +00:00
+image: /images/ryerson_haptics.jpg
 categories: haptics
 author: "William Retnaraj"
 venue: "Research internship, Ryerson University (Prof. Kourosh Zareinia)"
