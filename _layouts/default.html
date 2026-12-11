@@ -35,10 +35,10 @@
                 William Retnaraj
               </h1>
               <p>
-                I am a first-year PhD student at the Mechanical and Aerospace Engineering Department, <a href="https://ucsd.edu/">University of California San Diego</a>. I hold a Bachelor's and Master's Degree in Aerospace Engineering from the <a href="https://iitkgp.ac.in/">Indian Institute of Technology Kharagpur</a>.
+                I am a third-year PhD student in the Department of Mechanical and Aerospace Engineering at the <a href="https://ucsd.edu/">University of California San Diego</a>. I hold a Bachelor's and Master's Degree in Aerospace Engineering from the <a href="https://iitkgp.ac.in/">Indian Institute of Technology Kharagpur</a>.
               </p>
               <p>
-                My PhD supervisor is <a href="http://terrano.ucsd.edu/jorge/">Professor Jorge Cortés</a>. My bachelor's thesis was supervised by <a href="http://www.facweb.iitkgp.ac.in/~ahota/index.html">Professor Ashish Hota</a>, on the online identification of epidemic spread models during which I also worked with <a href="https://sites.google.com/view/philpare/home"> Professor Philip Paré</a> at Purdue University.
+                My PhD supervisor is <a href="http://terrano.ucsd.edu/jorge/">Professor Jorge Cortés</a>, and I also work closely with <a href="https://motion.me.ucsb.edu/">Professor Francesco Bullo</a> at UC Santa Barbara. My bachelor's thesis was supervised by <a href="http://www.facweb.iitkgp.ac.in/~ahota/index.html">Professor Ashish Hota</a>, on the online identification of epidemic spread models during which I also worked with <a href="https://sites.google.com/view/philpare/home"> Professor Philip Paré</a> at Purdue University.
               </p>
               <p style="text-align:center">
                 <a target="_blank" href="https://mailhide.io/e/kUUV3UZU"> Email</a> &nbsp;/&nbsp;
@@ -58,7 +58,7 @@
             <td style="padding:2.5%;width:100%;vertical-align:middle">
               <h2>Research</h2>
               <p>
-                I work with networked dynamical systems and nonlinear systems theory.
+                I study the dynamics and stability of recurrent neural networks using tools from control theory. My current work focuses on firing-rate and linear-threshold network models of neural populations: global stability certificates through Lyapunov diagonal stability, the fast and slow timescale limits of linear-threshold networks, and how excitatory&ndash;inhibitory structure shapes competition and function in neural circuits. More broadly, I am interested in the connections between neural dynamics, optimization, model predictive control, and machine learning.
               </p>
             </td>
           </tr>
@@ -70,7 +70,9 @@
           {% if cat == 'research' %}
           <tr>
             <td style="padding:2.5%;width:25%;vertical-align:middle;min-width:120px">
+              {% if post.image %}
               <img src="/tn{{post.image}}" alt="project image" style="width:auto; height:auto; max-width:100%;" />
+              {% endif %}
             </td>
             <td style="padding:2.5%;width:75%;vertical-align:middle">
               <h3>{{post.title}}</h3>
@@ -133,7 +135,9 @@
           {% if cat != 'research' and cat != 'Intel' %}
           <tr>
             <td style="padding:2.5%;width:25%;vertical-align:middle;min-width:120px">
+              {% if post.image %}
               <img src="/tn{{post.image}}" alt="project image" style="width:auto; height:auto; max-width:100%;" />
+              {% endif %}
             </td>
             <td style="padding:2.5%;width:75%;vertical-align:middle">
               <h3>{{post.title}}</h3>
